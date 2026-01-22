@@ -1,3 +1,14 @@
+body {
+    background-color: #f9f6f6;
+}
+
 #title {
-    color: rgb(71, 56, 239);
+    color: rgb(138, 239, 56);
+}
+
+.btn {
+    background-color: #28a1fe;
+    padding: 10px;
+    color: beige;
+    
 }
